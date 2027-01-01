@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-31T12:32:32.603290+00:00",
+  "fetchedAt": "2027-01-01T13:00:00.914592+00:00",
   "perEcosystem": {
     "PyPI": {
-      "scanned": 27534,
-      "kept": 12355
+      "scanned": 27538,
+      "kept": 12359
     },
     "npm": {
-      "scanned": 235092,
-      "kept": 226543
+      "scanned": 235096,
+      "kept": 226547
     },
     "Pub": {
       "scanned": 14,
       "kept": 0
     }
   },
-  "totalEntries": 238898,
-  "version": "41aa8f5554cb"
+  "totalEntries": 238906,
+  "version": "c7ea4d0ec1de"
 }
